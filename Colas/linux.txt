@@ -1,0 +1,23 @@
+--- Navegacao e arquivos ---
+ls -l             -> Lista arquivos detalhado
+pwd               -> Mostra diretorio atual
+cd pasta          -> Entra em uma pasta
+mkdir novaPasta   -> Cria pasta
+rm arquivo        -> Remove arquivo
+rm -r pasta       -> Remove pasta e conteudo
+cp a.txt b.txt    -> Copia arquivo
+mv a.txt pasta/   -> Move ou renomeia
+
+--- Visualizar conteudo ---
+cat arquivo.txt   -> Mostra conteudo
+less arquivo.txt  -> Visualiza conteudo com scroll
+head arquivo.txt  -> Mostra inicio do arquivo
+tail arquivo.txt  -> Mostra final do arquivo
+
+--- Busca e pesquisa ---
+grep "palavra" arq.txt   -> Busca palavra no arquivo
+find . -name "*.cpp"     -> Busca arquivos por padrao
+
+--- Permissoes ---
+chmod 755 arquivo.sh      -> Altera permissoes
+chown user:group arquivo  -> Altera dono do arquivo

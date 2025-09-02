@@ -1,0 +1,111 @@
+--- GEOMETRIA ANALITICA E ALGEBRA LINEAR ---
+
+--- PONTOS E VETORES ---
+Ponto Medio entre A(x1,y1) e B(x2,y2):
+M = ((x1+x2)/2 , (y1+y2)/2)
+
+Distancia entre A(x1,y1) e B(x2,y2):
+d = sqrt((x2-x1)^2 + (y2-y1)^2)
+
+Distancia entre A(x1,y1,z1) e B(x2,y2,z2):
+d = sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2)
+
+Vetor AB = B - A
+AB = (Bx - Ax, By - Ay, Bz - Az)
+
+Norma (modulo) do vetor:
+|v| = sqrt(vx^2 + vy^2 + vz^2)
+
+Produto Escalar:
+A.B = |A||B|cos(theta)
+A.B = Ax*Bx + Ay*By + Az*Bz
+
+Produto Vetorial:
+A x B = (Ay*Bz - Az*By, Az*Bx - Ax*Bz, Ax*By - Ay*Bx)
+
+Produto Misto:
+[A B C] = A . (B x C)
+
+---
+
+--- RETAS E PLANOS ---
+Equacao da Reta (parametrica):
+x = x0 + a*t
+y = y0 + b*t
+z = z0 + c*t
+
+Equacao da Reta (vetorial):
+r = r0 + t*v
+
+Equacao do Plano:
+Ax + By + Cz + D = 0
+
+Distancia de ponto a plano:
+d = |Ax0 + By0 + Cz0 + D| / sqrt(A^2 + B^2 + C^2)
+
+Distancia de ponto a reta 3D:
+d = |(P0-P).v x| / |v|
+ou usando produto vetorial entre vetor ponto-reta e vetor diretor
+
+---
+
+--- MATRIZES ---
+Matriz A = [aij] m x n
+
+Determinante 2x2:
+|a b|
+|c d| = ad - bc
+
+Determinante 3x3:
+|a b c|
+|d e f|
+|g h i| = aei + bfg + cdh - ceg - bdi - afh
+
+Transposta:
+A^T trocando linhas por colunas
+
+Matriz Inversa 2x2:
+A^-1 = 1/det(A) * [d -b; -c a]
+
+Multiplicacao de matrizes:
+C = A*B, dimensoes compatíveis
+Cij = soma_k (Aik * Bkj)
+
+Regra de Cramer (sistema nxn):
+x_i = det(A_i)/det(A)
+onde A_i substitui a i-esima coluna pelos termos independentes
+
+---
+
+--- GAUSS E GAUSS-JORDAN ---
+Objetivo: resolver sistemas lineares
+
+Gauss:
+1- Transformar sistema em matriz aumentada
+2- Triangularizar por eliminacao (zerar abaixo do pivô)
+3- Substituicao regressiva para achar variaveis
+
+Gauss-Jordan:
+1- Transformar matriz aumentada em forma reduzida
+2- Zerando acima e abaixo do pivô
+3- Resultado direto na ultima coluna (sem substituicao regressiva)
+
+Operacoes Elementares:
+- Troca de linhas
+- Multiplicar linha por constante nao nula
+- Somar linha multiplicada por constante a outra linha
+
+---
+
+--- OUTROS ---
+Determinante de triangular:
+det(A) = produto da diagonal principal
+
+Propriedades produto escalar:
+- Comutativo: A.B = B.A
+- Distributivo: A.(B+C) = A.B + A.C
+
+Propriedades produto vetorial:
+- Anti-comutativo: A x B = -(B x A)
+- Distributivo: A x (B+C) = A x B + A x C
+- Escalar vezes vetor: (kA) x B = k(A x B)

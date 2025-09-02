@@ -1,0 +1,33 @@
+--- Git Basico ---
+git config --global user.name "Seu Nome"
+git config --global user.email "seu@email.com"
+git init                -> Inicializa repositorio
+git clone URL           -> Clona um repositorio remoto
+git status              -> Mostra status dos arquivos
+git add arquivo.cpp     -> Adiciona arquivo especifico
+git add .               -> Adiciona todos os arquivos
+git commit -m "msg"     -> Cria um commit
+git push origin main    -> Envia para o GitHub
+git pull                -> Baixa alteracoes
+
+--- Branches ---
+git branch nome-branch      -> Cria branch
+git checkout nome-branch    -> Troca para branch
+git merge nome-branch       -> Faz merge
+git branch -d nome-branch   -> Deleta branch
+
+--- Historicos e logs ---
+git log --oneline       -> Historico resumido
+git log --graph --all   -> Historico em grafico
+git show <commit>       -> Detalhes de um commit
+
+--- Correcao e limpeza ---
+git reset --soft HEAD~1     -> Volta 1 commit, mantem mudancas
+git reset --hard HEAD~1     -> Volta 1 commit, descarta mudancas
+git clean -fd               -> Remove arquivos nao rastreados
+git checkout -- arquivo.txt -> Volta arquivo ao ultimo commit
+git revert <commit>         -> Cria commit que desfaz outro
+
+--- Tags ---
+git tag v1.0            -> Marca versao
+git push origin v1.0    -> Envia tag pro remoto

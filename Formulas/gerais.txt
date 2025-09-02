@@ -1,0 +1,131 @@
+--- ALGEBRA E MATRIZES ---
+
+Soma, Subtracao, Multiplicacao:
+(a+b)^2 = a^2 + 2ab + b^2
+(a-b)^2 = a^2 - 2ab + b^2
+(a+b)(a-b) = a^2 - b^2
+
+Fatoracao:
+ax^2 + bx + c = a(x - x1)(x - x2)
+x^3 + y^3 = (x+y)(x^2 - xy + y^2)
+x^3 - y^3 = (x-y)(x^2 + xy + y^2)
+
+Equacao Quadratica:
+ax^2 + bx + c = 0
+x = (-b ± sqrt(b^2 - 4ac)) / (2a)
+
+Determinante 2x2:
+|a b|
+|c d| = ad - bc
+
+Determinante 3x3:
+|a b c|
+|d e f|
+|g h i| = aei + bfg + cdh - ceg - bdi - afh
+
+Transposta:
+A^T = trocar linhas por colunas
+
+Matriz Inversa 2x2:
+A^-1 = 1/det(A) * [d -b; -c a]
+
+---
+
+--- CALCULO 1, 2 E 3 ---
+
+Derivadas:
+d(x^n)/dx = n*x^(n-1)
+d(sinx)/dx = cosx
+d(cosx)/dx = -sinx
+d(tanx)/dx = sec^2x
+d(e^x)/dx = e^x
+d(lnx)/dx = 1/x
+
+Integracao:
+∫x^n dx = x^(n+1)/(n+1) (n != -1)
+∫1/x dx = ln|x|
+∫e^x dx = e^x
+∫sinx dx = -cosx
+∫cosx dx = sinx
+∫sec^2x dx = tanx
+∫csc^2x dx = -cotx
+
+Limites Notaveis:
+lim x->0 (sinx)/x = 1
+lim x->0 (1-cosx)/x = 0
+lim x->0 (1+x)^(1/x) = e
+
+Series:
+Serie Geometrica: S = a/(1-r) (|r|<1)
+Serie de Taylor: f(x) = sum (f^n(a)/n!)*(x-a)^n
+Serie de Maclaurin: f(x) = sum (f^n(0)/n!)*x^n
+
+Multivariavel:
+grad f = (df/dx, df/dy, df/dz)
+dz = f_x dx + f_y dy + f_z dz
+Integracao dupla/tripla: ∫∫_R f(x,y)dA , ∫∫∫_R f(x,y,z)dV
+
+Teoremas Vetoriais:
+Green, Gauss (divergencia), Stokes
+
+---
+
+--- TRIGONOMETRIA ---
+
+Identidades Basicas:
+sen^2x + cos^2x = 1
+1 + tan^2x = sec^2x
+1 + cot^2x = csc^2x
+
+Formulas de soma e diferenca:
+sen(a+b) = sen a cos b + cos a sen b
+cos(a+b) = cos a cos b - sen a sen b
+tan(a+b) = (tan a + tan b)/(1 - tan a * tan b)
+
+Formulas de duplicacao:
+sen(2x) = 2 sen x cos x
+cos(2x) = cos^2 x - sen^2 x = 2 cos^2 x - 1 = 1 - 2 sen^2 x
+tan(2x) = 2 tan x / (1 - tan^2 x)
+
+---
+
+--- LOGARITMOS E EXPONENCIAIS ---
+
+Propriedades de log:
+log(a*b) = log a + log b
+log(a/b) = log a - log b
+log(a^n) = n * log a
+
+Exponenciais:
+a^m * a^n = a^(m+n)
+(a^m)^n = a^(m*n)
+e^ln(x) = x
+
+---
+
+--- COMBINATORIA E PROBABILIDADE ---
+
+Permutacao: P(n,k) = n!/(n-k)!
+Combinacao: C(n,k) = n!/(k!(n-k)!)
+Fatorial: n! = n*(n-1)*(n-2)*...*1
+
+Probabilidade:
+P(A) = casos favoraveis / casos possiveis
+Probabilidade de eventos independentes: P(A∩B) = P(A)*P(B)
+Probabilidade de eventos mutuamente exclusivos: P(A∪B) = P(A)+P(B)
+
+---
+
+--- FISICA BASICA ---
+
+Cinematica:
+v = Δs / Δt
+a = Δv / Δt
+s = s0 + v0*t + 1/2 a t^2
+
+Leis de Newton:
+F = m*a
+P = F/A (pressao)
+W = F*d (trabalho)
+Ecin = 1/2 m v^2
+Epot = m*g*h

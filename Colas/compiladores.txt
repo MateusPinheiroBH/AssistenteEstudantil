@@ -1,0 +1,18 @@
+--- Compilacao basica ---
+g++ main.cpp -o programa       -> Compila C++
+gcc main.c -o programa         -> Compila C
+
+--- Opcoes uteis ---
+g++ -Wall main.cpp -o prog     -> Mostra warnings
+g++ -Wextra main.cpp -o prog   -> Warnings extras
+g++ -g main.cpp -o prog        -> Compila com debug info (gdb)
+g++ -O2 main.cpp -o prog       -> Otimizacao
+g++ -std=c++17 main.cpp -o prog-> Especifica padrao C++17
+
+--- Multiplos arquivos ---
+g++ main.cpp functions.cpp -o assistente
+
+--- Objetos separados ---
+g++ -c functions.cpp            -> Gera objeto functions.o
+g++ -c main.cpp                 -> Gera objeto main.o
+g++ main.o functions.o -o assistente
